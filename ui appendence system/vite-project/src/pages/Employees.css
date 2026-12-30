@@ -1,0 +1,262 @@
+
+.employees-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.employees-header {
+  margin-bottom: 30px;
+}
+
+.employees-header h1 {
+  color: #172554;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.employees-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.employee-form-card {
+  background: #ffffff;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.employee-form-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.employee-form-heading h2 {
+  color: #172554;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.employee-form-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.employee-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.employee-input-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employee-input-group input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  color: #172554;
+  background: #ffffff;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.employee-input-group input::placeholder {
+  color: #94a3b8;
+}
+
+.employee-input-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.employee-submit-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  background: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.employee-submit-btn:hover {
+  background: #1e40af;
+}
+
+@media (max-width: 600px) {
+  .employees-page {
+    padding: 18px;
+  }
+
+  .employee-form-card {
+    padding: 22px 18px;
+  }
+
+  .employees-header h1 {
+    font-size: 23px;
+  }
+}
+
+
+
+.employee-message {
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.employee-message.success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.employee-message.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+
+/* Registered Employees List */
+
+.employee-list-card {
+  background: #ffffff;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  max-width: 1100px;
+  width: 100%;
+}
+
+.employee-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.employee-list-heading h2 {
+  color: #172554;
+  font-size: 20px;
+}
+
+.employee-list-heading span {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.employee-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employee-table th {
+  background: #f8fafc;
+  color: #475569;
+  padding: 15px;
+  font-size: 13px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.employee-table td {
+  padding: 15px;
+  color: #334155;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.employee-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.no-employees {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+}
+
+.employee-delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.employee-delete-btn:hover {
+  background: #fecaca;
+}
+
+.employee-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.employee-edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.employee-edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.employee-cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  padding: 12px 18px;
+  margin-top: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.employee-cancel-btn:hover {
+  background: #cbd5e1;
+}
